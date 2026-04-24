@@ -1,0 +1,16 @@
+version: 2
+
+models:
+  - name: fct_ad_insights_crool
+    description: "Fato de Ad Insights para o Power BI"
+    columns:
+      - name: id
+        tests: [unique, not_null]
+      - name: leads
+        tests: [not_null]
+
+  - name: dim_ads_crool
+    description: "Dimensão de anúncios deduplica por ad_id mais recente"
+    columns:
+      - name: ad_id
+        tests: [unique, not_null]

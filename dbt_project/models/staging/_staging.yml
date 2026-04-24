@@ -1,0 +1,14 @@
+version: 2
+
+models:
+  - name: stg_ad_insights_crool
+    description: "Dados brutos de Ad Insights limpos e tipados"
+    columns:
+      - name: id
+        tests: [unique, not_null]
+      - name: date
+        tests: [not_null]
+      - name: ad_id
+        tests: [not_null]
+  - name: stg_status_ads_crool
+    description: "Dados de status dos anúncios vindos da raw_ads"

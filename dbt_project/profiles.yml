@@ -1,0 +1,14 @@
+crool_analytics:
+  target: prod
+  outputs:
+    prod:
+      type: sqlserver
+      driver: "ODBC Driver 18 for SQL Server"
+      server: crool.database.windows.net
+      port: 1433
+      database: crool-dw
+      schema: marts
+      user: "{{ env_var('DB_USER') }}"
+      password: "{{ env_var('DB_PASSWORD') }}"
+      encrypt: true
+      trust_cert: false

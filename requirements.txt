@@ -1,0 +1,11 @@
+# DO NOT include azure-functions-worker in this file
+# The Python Worker is managed by Azure Functions platform
+# Manually managing azure-functions-worker may cause unexpected issues
+
+azure-functions
+requests
+pandas
+pyodbc
+pytz
+dbt-core==1.7.2
+dbt-sqlserver==1.7.2 
